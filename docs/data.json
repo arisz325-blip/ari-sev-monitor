@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-21T02:59:50+00:00",
- "started_at": "2026-11-21T02:59:01+00:00",
+ "generated_at": "2026-11-22T01:55:57+00:00",
+ "started_at": "2026-11-22T01:55:10+00:00",
  "source": {
   "name": "SEVs Register (ROVER)",
   "list_url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVApprovals"
@@ -10,7 +10,7 @@
   "in_force": 583,
   "expired": 555,
   "under_review": 0,
-  "new_recent": 16,
+  "new_recent": 15,
   "expiring_soon": 31,
   "with_report": 379,
   "without_report": 204,
@@ -28,20 +28,20 @@
  },
  "recent_events": [
   {
-   "type": "expired",
+   "at": "2026-11-21T02:59:50+00:00",
    "detail": "expired 21/11/2026",
    "sev": "SEV-000556",
    "title": "SEV-000556",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=1f3b68de-ce88-ee11-be36-00224893b6a9",
-   "at": "2026-11-21T02:59:50+00:00"
+   "type": "expired",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=1f3b68de-ce88-ee11-be36-00224893b6a9"
   },
   {
-   "type": "expired",
+   "at": "2026-11-21T02:59:50+00:00",
    "detail": "expired 21/11/2026",
    "sev": "SEV-000557",
    "title": "SEV-000557",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=0bd1a3a5-cf88-ee11-be36-002248933665",
-   "at": "2026-11-21T02:59:50+00:00"
+   "type": "expired",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=0bd1a3a5-cf88-ee11-be36-002248933665"
   },
   {
    "at": "2026-11-20T02:53:18+00:00",
@@ -705,8 +705,7 @@
    "variant": "ALL",
    "variant_details": "SSM vehicles built by Annex RV based on a Toyota Camroad first stage.",
    "notes": "This RVSA SEVs Register listing is for completed campervans as built as a second-stage manufacture by Annex RV and based in a first-stage Toyota Camroad ONLY.",
-   "first_seen": "2026-10-23T00:28:22+00:00",
-   "is_new": true
+   "first_seen": "2026-10-23T00:28:22+00:00"
   },
   {
    "sev": "SEV-001126",
