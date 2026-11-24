@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-11-23T02:18:59+00:00",
- "started_at": "2026-11-23T02:17:55+00:00",
+ "generated_at": "2026-11-24T05:45:54+00:00",
+ "started_at": "2026-11-24T05:44:53+00:00",
  "source": {
   "name": "SEVs Register (ROVER)",
   "list_url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVApprovals"
  },
  "counts": {
-  "total": 1138,
-  "in_force": 583,
+  "total": 1139,
+  "in_force": 584,
   "expired": 555,
   "under_review": 0,
-  "new_recent": 15,
-  "expiring_soon": 31,
+  "new_recent": 16,
+  "expiring_soon": 38,
   "with_report": 379,
-  "without_report": 204,
+  "without_report": 205,
   "model_reports": 1022
  },
  "makes": [],
@@ -27,6 +27,14 @@
   "categories": []
  },
  "recent_events": [
+  {
+   "type": "new",
+   "detail": "? - no end date \u00b7 category n/a",
+   "sev": "SEV-001146",
+   "title": "SEV-001146",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=98f35894-b4e7-f111-84e7-6045bde5377a",
+   "at": "2026-11-24T05:45:53+00:00"
+  },
   {
    "at": "2026-11-21T02:59:50+00:00",
    "detail": "expired 21/11/2026",
@@ -498,17 +506,20 @@
    "title": "SEV-000049",
    "type": "updated",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=97fcd41a-ce16-ec11-a301-0050569e60b7"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: SUZUKI -> n/a; Model: Swift -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000050",
-   "title": "SEV-000050",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=9bafa149-ce16-ec11-a301-0050569e60b7"
   }
  ],
  "entries": [
+  {
+   "sev": "SEV-001146",
+   "expiry_iso": "2029-11-23",
+   "status": "in_force",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=98f35894-b4e7-f111-84e7-6045bde5377a",
+   "criterion": "Left-Hand Drive Criterion",
+   "variant": "ALL",
+   "notes": "This RVSA SEVs Register entry seeks to relist SEV-000396 (expired 16 January 2026).",
+   "first_seen": "2026-11-24T05:45:53+00:00",
+   "is_new": true
+  },
   {
    "sev": "SEV-001145",
    "expiry_iso": "2029-11-18",
@@ -11016,7 +11027,8 @@
      "status": "In Force",
      "website": null
     }
-   ]
+   ],
+   "expiring_soon": true
   },
   {
    "sev": "SEV-000594",
@@ -11024,7 +11036,8 @@
    "status": "in_force",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=ae6bde34-2aea-ee11-a1fd-002248969682",
    "criterion": "Environmental Criterion",
-   "variant": "ALL"
+   "variant": "ALL",
+   "expiring_soon": true
   },
   {
    "sev": "SEV-000593",
@@ -11032,7 +11045,8 @@
    "status": "in_force",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=4d7ae509-2aea-ee11-a1fd-002248969682",
    "criterion": "Performance Criterion",
-   "variant": "575M Maranello"
+   "variant": "575M Maranello",
+   "expiring_soon": true
   },
   {
    "sev": "SEV-000592",
@@ -11040,7 +11054,8 @@
    "status": "in_force",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=227ae509-2aea-ee11-a1fd-002248969682",
    "criterion": "Performance Criterion",
-   "variant": "550 Barchetta Pininfarina"
+   "variant": "550 Barchetta Pininfarina",
+   "expiring_soon": true
   },
   {
    "sev": "SEV-000591",
@@ -11048,7 +11063,8 @@
    "status": "in_force",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=8b08e603-2aea-ee11-a1fd-002248969682",
    "criterion": "Performance Criterion",
-   "variant": "550 Maranello"
+   "variant": "550 Maranello",
+   "expiring_soon": true
   },
   {
    "sev": "SEV-000590",
@@ -11072,7 +11088,8 @@
      "status": "In Force",
      "website": "https://www.mdlreports.com.au"
     }
-   ]
+   ],
+   "expiring_soon": true
   },
   {
    "sev": "SEV-000589",
@@ -11096,7 +11113,8 @@
      "status": "In Force",
      "website": "https://www.shuimir.com"
     }
-   ]
+   ],
+   "expiring_soon": true
   },
   {
    "sev": "SEV-000588",
