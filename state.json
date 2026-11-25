@@ -39326,12 +39326,21 @@
    "expiry": "7/10/2029",
    "expiry_iso": "2029-10-07",
    "first_seen": "2026-10-09T01:47:20+00:00",
-   "has_report": false,
+   "has_report": true,
    "id": "f88a9ce2-c5c2-f111-aaaf-6045bde53ffe",
    "make": "",
    "model": "",
    "model_code": "",
-   "reports": [],
+   "reports": [
+    {
+     "compliance": "Complies",
+     "holder": "SYDNEY AVV PTY LTD",
+     "mre": "MRE-001023",
+     "status": "In Force",
+     "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/ModelReportDetails/?id=285dc4ab-4be8-f111-84e7-7ced8dd17624",
+     "website": "https://app.comptune.com.au"
+    }
+   ],
    "sev": "SEV-001118",
    "status": "in_force",
    "title": "SEV-001118",
@@ -39352,12 +39361,21 @@
    "expiry": "7/10/2029",
    "expiry_iso": "2029-10-07",
    "first_seen": "2026-10-09T01:47:20+00:00",
-   "has_report": false,
+   "has_report": true,
    "id": "0644afe8-c5c2-f111-aaaf-6045bde53ffe",
    "make": "",
    "model": "",
    "model_code": "",
-   "reports": [],
+   "reports": [
+    {
+     "compliance": "Complies",
+     "holder": "SYDNEY AVV PTY LTD",
+     "mre": "MRE-001023",
+     "status": "In Force",
+     "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/ModelReportDetails/?id=285dc4ab-4be8-f111-84e7-7ced8dd17624",
+     "website": "https://app.comptune.com.au"
+    }
+   ],
    "sev": "SEV-001119",
    "status": "in_force",
    "title": "SEV-001119",
@@ -40012,8 +40030,24 @@
    "variant": "ALL"
   }
  },
- "last_run": "2026-11-24T05:45:54+00:00",
+ "last_run": "2026-11-25T04:48:09+00:00",
  "recent_events": [
+  {
+   "at": "2026-11-25T04:48:09+00:00",
+   "detail": "a model report is now in force \u2014 SYDNEY AVV PTY LTD; a workshop can build it now",
+   "sev": "SEV-001118",
+   "title": "SEV-001118",
+   "type": "report_added",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=f88a9ce2-c5c2-f111-aaaf-6045bde53ffe"
+  },
+  {
+   "at": "2026-11-25T04:48:09+00:00",
+   "detail": "a model report is now in force \u2014 SYDNEY AVV PTY LTD; a workshop can build it now",
+   "sev": "SEV-001119",
+   "title": "SEV-001119",
+   "type": "report_added",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=0644afe8-c5c2-f111-aaaf-6045bde53ffe"
+  },
   {
    "at": "2026-11-24T05:45:53+00:00",
    "detail": "? - no end date \u00b7 category n/a",
@@ -41597,22 +41631,6 @@
    "title": "SEV-000187",
    "type": "updated",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=e95f19a0-5d98-ec11-a31b-0050569ede77"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: Toyota -> n/a; Model: MARK II IR-V -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000188",
-   "title": "SEV-000188",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=12a611a6-5d98-ec11-a31b-0050569ede77"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: MITSUBISHI -> n/a; Model: LANCER EVOLUTION VIII -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000189",
-   "title": "SEV-000189",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=1fc7c26e-5e98-ec11-a31b-0050569ede77"
   }
  ],
  "reports": {
@@ -59426,6 +59444,25 @@
    ],
    "subtype": "Specialist and Enthusiast Vehicles",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/ModelReportDetails/?id=b57250a6-91e3-f111-84e8-6045bdc28d64"
+  },
+  "MRE-001023": {
+   "build_range": "12/2023 - 2/2025",
+   "category": "",
+   "compliance": "Complies",
+   "holder": "SYDNEY AVV PTY LTD",
+   "id": "285dc4ab-4be8-f111-84e7-7ced8dd17624",
+   "linked": true,
+   "make": "",
+   "model": "",
+   "mre": "MRE-001023",
+   "report_status": "In Force",
+   "sev": [
+    "SEV-001118",
+    "SEV-001119"
+   ],
+   "subtype": "Specialist and Enthusiast Vehicles",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/ModelReportDetails/?id=285dc4ab-4be8-f111-84e7-7ced8dd17624",
+   "website": "https://app.comptune.com.au"
   }
  },
  "version": 2

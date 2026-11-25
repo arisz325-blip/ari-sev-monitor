@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-24T05:45:54+00:00",
- "started_at": "2026-11-24T05:44:53+00:00",
+ "generated_at": "2026-11-25T04:48:09+00:00",
+ "started_at": "2026-11-25T04:47:16+00:00",
  "source": {
   "name": "SEVs Register (ROVER)",
   "list_url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVApprovals"
@@ -12,9 +12,9 @@
   "under_review": 0,
   "new_recent": 16,
   "expiring_soon": 38,
-  "with_report": 379,
-  "without_report": 205,
-  "model_reports": 1022
+  "with_report": 381,
+  "without_report": 203,
+  "model_reports": 1023
  },
  "makes": [],
  "recent_days": 30,
@@ -28,12 +28,28 @@
  },
  "recent_events": [
   {
-   "type": "new",
+   "type": "report_added",
+   "detail": "a model report is now in force \u2014 SYDNEY AVV PTY LTD; a workshop can build it now",
+   "sev": "SEV-001118",
+   "title": "SEV-001118",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=f88a9ce2-c5c2-f111-aaaf-6045bde53ffe",
+   "at": "2026-11-25T04:48:09+00:00"
+  },
+  {
+   "type": "report_added",
+   "detail": "a model report is now in force \u2014 SYDNEY AVV PTY LTD; a workshop can build it now",
+   "sev": "SEV-001119",
+   "title": "SEV-001119",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=0644afe8-c5c2-f111-aaaf-6045bde53ffe",
+   "at": "2026-11-25T04:48:09+00:00"
+  },
+  {
+   "at": "2026-11-24T05:45:53+00:00",
    "detail": "? - no end date \u00b7 category n/a",
    "sev": "SEV-001146",
    "title": "SEV-001146",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=98f35894-b4e7-f111-84e7-6045bde5377a",
-   "at": "2026-11-24T05:45:53+00:00"
+   "type": "new",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=98f35894-b4e7-f111-84e7-6045bde5377a"
   },
   {
    "at": "2026-11-21T02:59:50+00:00",
@@ -490,22 +506,6 @@
    "title": "SEV-000047",
    "type": "updated",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=7faa81c4-cd16-ec11-a301-0050569e60b7"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: LEXUS -> n/a; Model: HS -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000048",
-   "title": "SEV-000048",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=75e379f5-cd16-ec11-a301-0050569e60b7"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: Mercedes-Benz -> n/a; Model: E-Class -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000049",
-   "title": "SEV-000049",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=97fcd41a-ce16-ec11-a301-0050569e60b7"
   }
  ],
  "entries": [
@@ -794,7 +794,16 @@
    "criterion": "Performance Criterion",
    "variant": "Cabriolet",
    "variant_details": "Cabriolet",
-   "first_seen": "2026-10-09T01:47:20+00:00"
+   "first_seen": "2026-10-09T01:47:20+00:00",
+   "has_report": true,
+   "reports": [
+    {
+     "mre": "MRE-001023",
+     "holder": "SYDNEY AVV PTY LTD",
+     "status": "In Force",
+     "website": "https://app.comptune.com.au"
+    }
+   ]
   },
   {
    "sev": "SEV-001118",
@@ -804,7 +813,16 @@
    "criterion": "Performance Criterion",
    "variant": "Coupe",
    "variant_details": "Coupe",
-   "first_seen": "2026-10-09T01:47:20+00:00"
+   "first_seen": "2026-10-09T01:47:20+00:00",
+   "has_report": true,
+   "reports": [
+    {
+     "mre": "MRE-001023",
+     "holder": "SYDNEY AVV PTY LTD",
+     "status": "In Force",
+     "website": "https://app.comptune.com.au"
+    }
+   ]
   },
   {
    "sev": "SEV-001117",
