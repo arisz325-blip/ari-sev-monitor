@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-25T04:48:09+00:00",
- "started_at": "2026-11-25T04:47:16+00:00",
+ "generated_at": "2026-11-26T03:58:50+00:00",
+ "started_at": "2026-11-26T03:57:49+00:00",
  "source": {
   "name": "SEVs Register (ROVER)",
   "list_url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVApprovals"
@@ -10,11 +10,11 @@
   "in_force": 584,
   "expired": 555,
   "under_review": 0,
-  "new_recent": 16,
+  "new_recent": 15,
   "expiring_soon": 38,
   "with_report": 381,
   "without_report": 203,
-  "model_reports": 1023
+  "model_reports": 1025
  },
  "makes": [],
  "recent_days": 30,
@@ -28,20 +28,20 @@
  },
  "recent_events": [
   {
-   "type": "report_added",
+   "at": "2026-11-25T04:48:09+00:00",
    "detail": "a model report is now in force \u2014 SYDNEY AVV PTY LTD; a workshop can build it now",
    "sev": "SEV-001118",
    "title": "SEV-001118",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=f88a9ce2-c5c2-f111-aaaf-6045bde53ffe",
-   "at": "2026-11-25T04:48:09+00:00"
+   "type": "report_added",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=f88a9ce2-c5c2-f111-aaaf-6045bde53ffe"
   },
   {
-   "type": "report_added",
+   "at": "2026-11-25T04:48:09+00:00",
    "detail": "a model report is now in force \u2014 SYDNEY AVV PTY LTD; a workshop can build it now",
    "sev": "SEV-001119",
    "title": "SEV-001119",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=0644afe8-c5c2-f111-aaaf-6045bde53ffe",
-   "at": "2026-11-25T04:48:09+00:00"
+   "type": "report_added",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=0644afe8-c5c2-f111-aaaf-6045bde53ffe"
   },
   {
    "at": "2026-11-24T05:45:53+00:00",
@@ -704,8 +704,7 @@
    "variant": "A110, A110 GT: A110S",
    "variant_details": "A110; A110 GT; A110S variants only",
    "notes": "This RVSA SEVs Register entry is for A110; A110 GT; A110S variants from the specified build date ONLY.",
-   "first_seen": "2026-10-27T01:16:44+00:00",
-   "is_new": true
+   "first_seen": "2026-10-27T01:16:44+00:00"
   },
   {
    "sev": "SEV-001127",
@@ -1362,6 +1361,12 @@
    "notes": "model code GAYA16 AWFAZ, 6 Speed Manual Transmission ONLY (6MT AWD)",
    "has_report": true,
    "reports": [
+    {
+     "mre": "MRE-001025",
+     "holder": "SYDNEY AVV PTY LTD",
+     "status": "In Force",
+     "website": "https://app.comptune.com.au"
+    },
     {
      "mre": "MRE-001016",
      "holder": "SHUI MIR PTY LTD",
@@ -8588,6 +8593,12 @@
    "variant": "ALL",
    "has_report": true,
    "reports": [
+    {
+     "mre": "MRE-001024",
+     "holder": "VEHICLE DEVELOPMENT CORPORATION PTY LTD",
+     "status": "In Force",
+     "website": "https://www.vdc.com.au"
+    },
     {
      "mre": "MRE-000281",
      "holder": "PERFORMAX INTERNATIONAL PTY LTD",
