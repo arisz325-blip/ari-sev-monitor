@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-26T03:58:50+00:00",
- "started_at": "2026-11-26T03:57:49+00:00",
+ "generated_at": "2026-11-27T03:57:44+00:00",
+ "started_at": "2026-11-27T03:56:38+00:00",
  "source": {
   "name": "SEVs Register (ROVER)",
   "list_url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVApprovals"
@@ -10,7 +10,7 @@
   "in_force": 584,
   "expired": 555,
   "under_review": 0,
-  "new_recent": 15,
+  "new_recent": 14,
   "expiring_soon": 38,
   "with_report": 381,
   "without_report": 203,
@@ -692,8 +692,7 @@
      "status": "In Force",
      "website": "https://app.comptune.com.au"
     }
-   ],
-   "is_new": true
+   ]
   },
   {
    "sev": "SEV-001128",
