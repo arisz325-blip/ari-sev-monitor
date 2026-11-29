@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-11-28T03:44:53+00:00",
- "started_at": "2026-11-28T03:43:28+00:00",
+ "generated_at": "2026-11-29T02:52:17+00:00",
+ "started_at": "2026-11-29T02:51:09+00:00",
  "source": {
   "name": "SEVs Register (ROVER)",
   "list_url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVApprovals"
  },
  "counts": {
-  "total": 1139,
-  "in_force": 584,
-  "expired": 555,
+  "total": 1140,
+  "in_force": 578,
+  "expired": 562,
   "under_review": 0,
-  "new_recent": 14,
-  "expiring_soon": 38,
-  "with_report": 381,
-  "without_report": 203,
+  "new_recent": 15,
+  "expiring_soon": 31,
+  "with_report": 379,
+  "without_report": 199,
   "model_reports": 1025
  },
  "makes": [],
@@ -27,6 +27,70 @@
   "categories": []
  },
  "recent_events": [
+  {
+   "type": "new",
+   "detail": "? - no end date \u00b7 category n/a",
+   "sev": "SEV-001134",
+   "title": "SEV-001134",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=a31523fc-bedb-f111-84e8-000d3acaf0b6",
+   "at": "2026-11-29T02:52:17+00:00"
+  },
+  {
+   "type": "expired",
+   "detail": "expired 29/11/2026",
+   "sev": "SEV-000558",
+   "title": "SEV-000558",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=8768ab42-318f-ee11-be36-002248933665",
+   "at": "2026-11-29T02:52:17+00:00"
+  },
+  {
+   "type": "expired",
+   "detail": "expired 29/11/2026",
+   "sev": "SEV-000559",
+   "title": "SEV-000559",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=d668ab42-318f-ee11-be36-002248933665",
+   "at": "2026-11-29T02:52:17+00:00"
+  },
+  {
+   "type": "expired",
+   "detail": "expired 29/11/2026",
+   "sev": "SEV-000560",
+   "title": "SEV-000560",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=47c73381-318f-ee11-be36-002248933665",
+   "at": "2026-11-29T02:52:17+00:00"
+  },
+  {
+   "type": "expired",
+   "detail": "expired 29/11/2026",
+   "sev": "SEV-000561",
+   "title": "SEV-000561",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=527fcd42-328f-ee11-be36-002248933665",
+   "at": "2026-11-29T02:52:17+00:00"
+  },
+  {
+   "type": "expired",
+   "detail": "expired 29/11/2026",
+   "sev": "SEV-000562",
+   "title": "SEV-000562",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=73232da7-328f-ee11-be36-00224893b6a9",
+   "at": "2026-11-29T02:52:17+00:00"
+  },
+  {
+   "type": "expired",
+   "detail": "expired 29/11/2026",
+   "sev": "SEV-000563",
+   "title": "SEV-000563",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=80e0cce4-328f-ee11-be36-00224893b6a9",
+   "at": "2026-11-29T02:52:17+00:00"
+  },
+  {
+   "type": "expired",
+   "detail": "expired 29/11/2026",
+   "sev": "SEV-000564",
+   "title": "SEV-000564",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=2ddea1ef-338f-ee11-be36-00224893b6a9",
+   "at": "2026-11-29T02:52:17+00:00"
+  },
   {
    "at": "2026-11-25T04:48:09+00:00",
    "detail": "a model report is now in force \u2014 SYDNEY AVV PTY LTD; a workshop can build it now",
@@ -442,73 +506,21 @@
    "title": "SEV-000039",
    "type": "updated",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=ae07c24a-cc16-ec11-a301-0050569e60b7"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: Toyota -> n/a; Model: Blade -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000040",
-   "title": "SEV-000040",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=c7e1a48b-cc16-ec11-a301-0050569e60b7"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: NISSAN -> n/a; Model: X-Trail -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000041",
-   "title": "SEV-000041",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=a56d50af-cc16-ec11-a301-0050569e60b7"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: Honda -> n/a; Model: Fit Hybrid -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000042",
-   "title": "SEV-000042",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=8cabd7e8-cc16-ec11-a301-0050569e60b7"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: Honda -> n/a; Model: N-One -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000043",
-   "title": "SEV-000043",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=16020c14-cd16-ec11-a301-0050569e60b7"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: SUZUKI -> n/a; Model: Jimny -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000044",
-   "title": "SEV-000044",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=e4c1c33c-cd16-ec11-a301-0050569e60b7"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: Toyota -> n/a; Model: MR2 -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000045",
-   "title": "SEV-000045",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=f6030468-cd16-ec11-a301-0050569e60b7"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: Honda -> n/a; Model: Integra -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000046",
-   "title": "SEV-000046",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=281d8499-cd16-ec11-a301-0050569e60b7"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: Toyota -> n/a; Model: Hiace -> n/a; Category: NA - Light Goods Vehicle -> n/a",
-   "sev": "SEV-000047",
-   "title": "SEV-000047",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=7faa81c4-cd16-ec11-a301-0050569e60b7"
   }
  ],
  "entries": [
+  {
+   "sev": "SEV-001134",
+   "expiry_iso": "2029-11-28",
+   "status": "in_force",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=a31523fc-bedb-f111-84e8-000d3acaf0b6",
+   "criterion": "Mobility Criterion",
+   "variant": "ALL",
+   "variant_details": "Prius Alpha ZVW40 and ZVW41 model codes fitted with Welcab swivel seat mobility features ONLY",
+   "notes": "This Register listing is for Toyota Prius Alpha ZVW40 and ZVW41 model codes fitted with Welcab swivel seat mobility features ONLY",
+   "first_seen": "2026-11-29T02:52:17+00:00",
+   "is_new": true
+  },
   {
    "sev": "SEV-001146",
    "expiry_iso": "2029-11-23",
@@ -11586,16 +11598,15 @@
   {
    "sev": "SEV-000564",
    "expiry_iso": "2026-11-29",
-   "status": "in_force",
+   "status": "expired",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=2ddea1ef-338f-ee11-be36-00224893b6a9",
    "criterion": "Campervans and Motorhomes Criterion",
-   "variant": "ALL",
-   "expiring_soon": true
+   "variant": "ALL"
   },
   {
    "sev": "SEV-000563",
    "expiry_iso": "2026-11-29",
-   "status": "in_force",
+   "status": "expired",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=80e0cce4-328f-ee11-be36-00224893b6a9",
    "criterion": "Rarity Criterion",
    "variant": "Tuscan",
@@ -11608,23 +11619,21 @@
      "status": "In Force",
      "website": null
     }
-   ],
-   "expiring_soon": true
+   ]
   },
   {
    "sev": "SEV-000562",
    "expiry_iso": "2026-11-29",
-   "status": "in_force",
+   "status": "expired",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=73232da7-328f-ee11-be36-00224893b6a9",
    "criterion": "Rarity Criterion",
    "variant": "RTR",
-   "variant_details": "W09 prefixed VIN ONLY, which designates RUF-manufactured vehicle",
-   "expiring_soon": true
+   "variant_details": "W09 prefixed VIN ONLY, which designates RUF-manufactured vehicle"
   },
   {
    "sev": "SEV-000561",
    "expiry_iso": "2026-11-29",
-   "status": "in_force",
+   "status": "expired",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=527fcd42-328f-ee11-be36-002248933665",
    "criterion": "Mobility Criterion",
    "variant": "Welcab",
@@ -11649,35 +11658,31 @@
      "status": "In Force",
      "website": null
     }
-   ],
-   "expiring_soon": true
+   ]
   },
   {
    "sev": "SEV-000560",
    "expiry_iso": "2026-11-29",
-   "status": "in_force",
+   "status": "expired",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=47c73381-318f-ee11-be36-002248933665",
    "criterion": "Rarity Criterion",
-   "variant": "900 ROCKET R",
-   "expiring_soon": true
+   "variant": "900 ROCKET R"
   },
   {
    "sev": "SEV-000559",
    "expiry_iso": "2026-11-29",
-   "status": "in_force",
+   "status": "expired",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=d668ab42-318f-ee11-be36-002248933665",
    "criterion": "Rarity Criterion",
-   "variant": "XLP 900 6X6",
-   "expiring_soon": true
+   "variant": "XLP 900 6X6"
   },
   {
    "sev": "SEV-000558",
    "expiry_iso": "2026-11-29",
-   "status": "in_force",
+   "status": "expired",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=8768ab42-318f-ee11-be36-002248933665",
    "criterion": "Rarity Criterion",
-   "variant": "XLP 800 6X6",
-   "expiring_soon": true
+   "variant": "XLP 800 6X6"
   },
   {
    "sev": "SEV-000557",
