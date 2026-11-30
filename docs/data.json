@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T02:52:17+00:00",
- "started_at": "2026-11-29T02:51:09+00:00",
+ "generated_at": "2026-11-30T03:10:18+00:00",
+ "started_at": "2026-11-30T03:09:27+00:00",
  "source": {
   "name": "SEVs Register (ROVER)",
   "list_url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVApprovals"
@@ -14,7 +14,7 @@
   "expiring_soon": 31,
   "with_report": 379,
   "without_report": 199,
-  "model_reports": 1025
+  "model_reports": 1026
  },
  "makes": [],
  "recent_days": 30,
@@ -28,68 +28,68 @@
  },
  "recent_events": [
   {
-   "type": "new",
+   "at": "2026-11-29T02:52:17+00:00",
    "detail": "? - no end date \u00b7 category n/a",
    "sev": "SEV-001134",
    "title": "SEV-001134",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=a31523fc-bedb-f111-84e8-000d3acaf0b6",
-   "at": "2026-11-29T02:52:17+00:00"
+   "type": "new",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=a31523fc-bedb-f111-84e8-000d3acaf0b6"
   },
   {
-   "type": "expired",
+   "at": "2026-11-29T02:52:17+00:00",
    "detail": "expired 29/11/2026",
    "sev": "SEV-000558",
    "title": "SEV-000558",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=8768ab42-318f-ee11-be36-002248933665",
-   "at": "2026-11-29T02:52:17+00:00"
+   "type": "expired",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=8768ab42-318f-ee11-be36-002248933665"
   },
   {
-   "type": "expired",
+   "at": "2026-11-29T02:52:17+00:00",
    "detail": "expired 29/11/2026",
    "sev": "SEV-000559",
    "title": "SEV-000559",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=d668ab42-318f-ee11-be36-002248933665",
-   "at": "2026-11-29T02:52:17+00:00"
+   "type": "expired",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=d668ab42-318f-ee11-be36-002248933665"
   },
   {
-   "type": "expired",
+   "at": "2026-11-29T02:52:17+00:00",
    "detail": "expired 29/11/2026",
    "sev": "SEV-000560",
    "title": "SEV-000560",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=47c73381-318f-ee11-be36-002248933665",
-   "at": "2026-11-29T02:52:17+00:00"
+   "type": "expired",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=47c73381-318f-ee11-be36-002248933665"
   },
   {
-   "type": "expired",
+   "at": "2026-11-29T02:52:17+00:00",
    "detail": "expired 29/11/2026",
    "sev": "SEV-000561",
    "title": "SEV-000561",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=527fcd42-328f-ee11-be36-002248933665",
-   "at": "2026-11-29T02:52:17+00:00"
+   "type": "expired",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=527fcd42-328f-ee11-be36-002248933665"
   },
   {
-   "type": "expired",
+   "at": "2026-11-29T02:52:17+00:00",
    "detail": "expired 29/11/2026",
    "sev": "SEV-000562",
    "title": "SEV-000562",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=73232da7-328f-ee11-be36-00224893b6a9",
-   "at": "2026-11-29T02:52:17+00:00"
+   "type": "expired",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=73232da7-328f-ee11-be36-00224893b6a9"
   },
   {
-   "type": "expired",
+   "at": "2026-11-29T02:52:17+00:00",
    "detail": "expired 29/11/2026",
    "sev": "SEV-000563",
    "title": "SEV-000563",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=80e0cce4-328f-ee11-be36-00224893b6a9",
-   "at": "2026-11-29T02:52:17+00:00"
+   "type": "expired",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=80e0cce4-328f-ee11-be36-00224893b6a9"
   },
   {
-   "type": "expired",
+   "at": "2026-11-29T02:52:17+00:00",
    "detail": "expired 29/11/2026",
    "sev": "SEV-000564",
    "title": "SEV-000564",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=2ddea1ef-338f-ee11-be36-00224893b6a9",
-   "at": "2026-11-29T02:52:17+00:00"
+   "type": "expired",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=2ddea1ef-338f-ee11-be36-00224893b6a9"
   },
   {
    "at": "2026-11-25T04:48:09+00:00",
@@ -10947,6 +10947,12 @@
    "variant_details": "AZSH32 Hybrid ONLY.",
    "has_report": true,
    "reports": [
+    {
+     "mre": "MRE-001026",
+     "holder": "SHUI MIR PTY LTD",
+     "status": "In Force",
+     "website": "https://www.shuimir.com"
+    },
     {
      "mre": "MRE-000965",
      "holder": "EXPRESS VEHICLE COMPLIANCE PTY LTD",

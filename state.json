@@ -19758,6 +19758,14 @@
    "model_code": "",
    "reports": [
     {
+     "compliance": "Substantially Complies - Minor and Inconsequential non-compliance",
+     "holder": "SHUI MIR PTY LTD",
+     "mre": "MRE-001026",
+     "status": "In Force",
+     "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/ModelReportDetails/?id=7282058d-2fec-f111-84e9-7ced8da22d99",
+     "website": "https://www.shuimir.com"
+    },
+    {
      "compliance": "Complies",
      "holder": "EXPRESS VEHICLE COMPLIANCE PTY LTD",
      "mre": "MRE-000965",
@@ -40073,7 +40081,7 @@
    "variant": "ALL"
   }
  },
- "last_run": "2026-11-29T02:52:17+00:00",
+ "last_run": "2026-11-30T03:10:18+00:00",
  "recent_events": [
   {
    "at": "2026-11-29T02:52:17+00:00",
@@ -59542,6 +59550,24 @@
    "subtype": "Specialist and Enthusiast Vehicles",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/ModelReportDetails/?id=9947eb78-0fe9-f111-84e7-7ced8dd17624",
    "website": "https://app.comptune.com.au"
+  },
+  "MRE-001026": {
+   "build_range": "11/2023 to current",
+   "category": "",
+   "compliance": "Substantially Complies - Minor and Inconsequential non-compliance",
+   "holder": "SHUI MIR PTY LTD",
+   "id": "7282058d-2fec-f111-84e9-7ced8da22d99",
+   "linked": true,
+   "make": "",
+   "model": "",
+   "mre": "MRE-001026",
+   "report_status": "In Force",
+   "sev": [
+    "SEV-000602"
+   ],
+   "subtype": "Specialist and Enthusiast Vehicles",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/ModelReportDetails/?id=7282058d-2fec-f111-84e9-7ced8da22d99",
+   "website": "https://www.shuimir.com"
   }
  },
  "version": 2
