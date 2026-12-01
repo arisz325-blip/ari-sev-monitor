@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T03:10:18+00:00",
- "started_at": "2026-11-30T03:09:27+00:00",
+ "generated_at": "2026-12-01T10:26:23+00:00",
+ "started_at": "2026-12-01T10:25:33+00:00",
  "source": {
   "name": "SEVs Register (ROVER)",
   "list_url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVApprovals"
@@ -12,9 +12,9 @@
   "under_review": 0,
   "new_recent": 15,
   "expiring_soon": 31,
-  "with_report": 379,
-  "without_report": 199,
-  "model_reports": 1026
+  "with_report": 381,
+  "without_report": 197,
+  "model_reports": 1028
  },
  "makes": [],
  "recent_days": 30,
@@ -27,6 +27,22 @@
   "categories": []
  },
  "recent_events": [
+  {
+   "type": "report_added",
+   "detail": "a model report is now in force \u2014 SYDNEY AVV PTY LTD; a workshop can build it now",
+   "sev": "SEV-001098",
+   "title": "SEV-001098",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=f1751d9d-1b9d-f111-b8db-6045bdc3707b",
+   "at": "2026-12-01T10:26:23+00:00"
+  },
+  {
+   "type": "report_added",
+   "detail": "a model report is now in force \u2014 SYDNEY AVV PTY LTD; a workshop can build it now",
+   "sev": "SEV-001113",
+   "title": "SEV-001113",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=7bb0c30e-e8bd-f111-aaad-7c1e52631efa",
+   "at": "2026-12-01T10:26:23+00:00"
+  },
   {
    "at": "2026-11-29T02:52:17+00:00",
    "detail": "? - no end date \u00b7 category n/a",
@@ -490,22 +506,6 @@
    "title": "SEV-000037",
    "type": "updated",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=524e770c-fb15-ec11-a313-0050569ede77"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: Honda -> n/a; Model: Civic Type R -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000038",
-   "title": "SEV-000038",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=fad9e3ae-fb15-ec11-a313-0050569ede77"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: Honda -> n/a; Model: Civic Type R -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000039",
-   "title": "SEV-000039",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=ae07c24a-cc16-ec11-a301-0050569e60b7"
   }
  ],
  "entries": [
@@ -881,7 +881,16 @@
    "variant": "ALL",
    "variant_details": "GLC 220d HEV variants only",
    "notes": "GLC 220d HEV variants only",
-   "first_seen": "2026-10-02T01:20:01+00:00"
+   "first_seen": "2026-10-02T01:20:01+00:00",
+   "has_report": true,
+   "reports": [
+    {
+     "mre": "MRE-001027",
+     "holder": "SYDNEY AVV PTY LTD",
+     "status": "In Force",
+     "website": "https://app.comptune.com.au"
+    }
+   ]
   },
   {
    "sev": "SEV-001112",
@@ -1069,7 +1078,16 @@
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=f1751d9d-1b9d-f111-b8db-6045bdc3707b",
    "criterion": "Environmental Criterion",
    "variant": "ALL",
-   "variant_details": "Mitsubishi Minicab MiEV EV NA category truck with model code U68T"
+   "variant_details": "Mitsubishi Minicab MiEV EV NA category truck with model code U68T",
+   "has_report": true,
+   "reports": [
+    {
+     "mre": "MRE-001028",
+     "holder": "SYDNEY AVV PTY LTD",
+     "status": "In Force",
+     "website": "https://app.comptune.com.au"
+    }
+   ]
   },
   {
    "sev": "SEV-001097",

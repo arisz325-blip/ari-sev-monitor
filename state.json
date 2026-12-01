@@ -38810,12 +38810,21 @@
    "expiry": "20/08/2029",
    "expiry_iso": "2029-08-20",
    "first_seen": null,
-   "has_report": false,
+   "has_report": true,
    "id": "f1751d9d-1b9d-f111-b8db-6045bdc3707b",
    "make": "",
    "model": "",
    "model_code": "",
-   "reports": [],
+   "reports": [
+    {
+     "compliance": "Substantially Complies - Minor and Inconsequential non-compliance",
+     "holder": "SYDNEY AVV PTY LTD",
+     "mre": "MRE-001028",
+     "status": "In Force",
+     "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/ModelReportDetails/?id=93d05ce7-39ed-f111-84e7-000d3a6a7a1d",
+     "website": "https://app.comptune.com.au"
+    }
+   ],
    "sev": "SEV-001098",
    "status": "in_force",
    "title": "SEV-001098",
@@ -39221,13 +39230,22 @@
    "expiry": "1/10/2029",
    "expiry_iso": "2029-10-01",
    "first_seen": "2026-10-02T01:20:01+00:00",
-   "has_report": false,
+   "has_report": true,
    "id": "7bb0c30e-e8bd-f111-aaad-7c1e52631efa",
    "make": "",
    "model": "",
    "model_code": "",
    "notes": "GLC 220d HEV variants only",
-   "reports": [],
+   "reports": [
+    {
+     "compliance": "Complies",
+     "holder": "SYDNEY AVV PTY LTD",
+     "mre": "MRE-001027",
+     "status": "In Force",
+     "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/ModelReportDetails/?id=a5607522-87ec-f111-84e9-6045bdc28a67",
+     "website": "https://app.comptune.com.au"
+    }
+   ],
    "sev": "SEV-001113",
    "status": "in_force",
    "title": "SEV-001113",
@@ -40081,8 +40099,24 @@
    "variant": "ALL"
   }
  },
- "last_run": "2026-11-30T03:10:18+00:00",
+ "last_run": "2026-12-01T10:26:23+00:00",
  "recent_events": [
+  {
+   "at": "2026-12-01T10:26:23+00:00",
+   "detail": "a model report is now in force \u2014 SYDNEY AVV PTY LTD; a workshop can build it now",
+   "sev": "SEV-001098",
+   "title": "SEV-001098",
+   "type": "report_added",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=f1751d9d-1b9d-f111-b8db-6045bdc3707b"
+  },
+  {
+   "at": "2026-12-01T10:26:23+00:00",
+   "detail": "a model report is now in force \u2014 SYDNEY AVV PTY LTD; a workshop can build it now",
+   "sev": "SEV-001113",
+   "title": "SEV-001113",
+   "type": "report_added",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=7bb0c30e-e8bd-f111-aaad-7c1e52631efa"
+  },
   {
    "at": "2026-11-29T02:52:17+00:00",
    "detail": "? - no end date \u00b7 category n/a",
@@ -41666,22 +41700,6 @@
    "title": "SEV-000177",
    "type": "updated",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=0d313591-f083-ec11-a31a-0050569ede77"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: NISSAN -> n/a; Model: LEAF  AZEO -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000178",
-   "title": "SEV-000178",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=bfd23ef9-f183-ec11-a307-0050569e60b7"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: NISSAN -> n/a; Model: Safari Spirit -> n/a; Category: MC - Off-Road Passenger Vehicle -> n/a",
-   "sev": "SEV-000179",
-   "title": "SEV-000179",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=ffd09e15-7585-ec11-a307-0050569e60b7"
   }
  ],
  "reports": {
@@ -59568,6 +59586,42 @@
    "subtype": "Specialist and Enthusiast Vehicles",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/ModelReportDetails/?id=7282058d-2fec-f111-84e9-7ced8da22d99",
    "website": "https://www.shuimir.com"
+  },
+  "MRE-001027": {
+   "build_range": "6/2022 - 2/2025",
+   "category": "",
+   "compliance": "Complies",
+   "holder": "SYDNEY AVV PTY LTD",
+   "id": "a5607522-87ec-f111-84e9-6045bdc28a67",
+   "linked": true,
+   "make": "",
+   "model": "",
+   "mre": "MRE-001027",
+   "report_status": "In Force",
+   "sev": [
+    "SEV-001113"
+   ],
+   "subtype": "Specialist and Enthusiast Vehicles",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/ModelReportDetails/?id=a5607522-87ec-f111-84e9-6045bdc28a67",
+   "website": "https://app.comptune.com.au"
+  },
+  "MRE-001028": {
+   "build_range": "12/2012 - 12/2017",
+   "category": "",
+   "compliance": "Substantially Complies - Minor and Inconsequential non-compliance",
+   "holder": "SYDNEY AVV PTY LTD",
+   "id": "93d05ce7-39ed-f111-84e7-000d3a6a7a1d",
+   "linked": true,
+   "make": "",
+   "model": "",
+   "mre": "MRE-001028",
+   "report_status": "In Force",
+   "sev": [
+    "SEV-001098"
+   ],
+   "subtype": "Specialist and Enthusiast Vehicles",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/ModelReportDetails/?id=93d05ce7-39ed-f111-84e7-000d3a6a7a1d",
+   "website": "https://app.comptune.com.au"
   }
  },
  "version": 2
