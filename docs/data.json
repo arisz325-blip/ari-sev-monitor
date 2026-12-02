@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T10:26:23+00:00",
- "started_at": "2026-12-01T10:25:33+00:00",
+ "generated_at": "2026-12-02T17:16:30+00:00",
+ "started_at": "2026-12-02T17:15:20+00:00",
  "source": {
   "name": "SEVs Register (ROVER)",
   "list_url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVApprovals"
@@ -28,20 +28,20 @@
  },
  "recent_events": [
   {
-   "type": "report_added",
+   "at": "2026-12-01T10:26:23+00:00",
    "detail": "a model report is now in force \u2014 SYDNEY AVV PTY LTD; a workshop can build it now",
    "sev": "SEV-001098",
    "title": "SEV-001098",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=f1751d9d-1b9d-f111-b8db-6045bdc3707b",
-   "at": "2026-12-01T10:26:23+00:00"
+   "type": "report_added",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=f1751d9d-1b9d-f111-b8db-6045bdc3707b"
   },
   {
-   "type": "report_added",
+   "at": "2026-12-01T10:26:23+00:00",
    "detail": "a model report is now in force \u2014 SYDNEY AVV PTY LTD; a workshop can build it now",
    "sev": "SEV-001113",
    "title": "SEV-001113",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=7bb0c30e-e8bd-f111-aaad-7c1e52631efa",
-   "at": "2026-12-01T10:26:23+00:00"
+   "type": "report_added",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=7bb0c30e-e8bd-f111-aaad-7c1e52631efa"
   },
   {
    "at": "2026-11-29T02:52:17+00:00",
