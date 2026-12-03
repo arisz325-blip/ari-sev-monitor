@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-02T17:16:30+00:00",
- "started_at": "2026-12-02T17:15:20+00:00",
+ "generated_at": "2026-12-03T21:22:31+00:00",
+ "started_at": "2026-12-03T21:21:13+00:00",
  "source": {
   "name": "SEVs Register (ROVER)",
   "list_url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVApprovals"
  },
  "counts": {
-  "total": 1140,
-  "in_force": 578,
-  "expired": 562,
+  "total": 1141,
+  "in_force": 576,
+  "expired": 565,
   "under_review": 0,
-  "new_recent": 15,
-  "expiring_soon": 31,
-  "with_report": 381,
-  "without_report": 197,
+  "new_recent": 16,
+  "expiring_soon": 28,
+  "with_report": 378,
+  "without_report": 198,
   "model_reports": 1028
  },
  "makes": [],
@@ -27,6 +27,38 @@
   "categories": []
  },
  "recent_events": [
+  {
+   "type": "new",
+   "detail": "? - no end date \u00b7 category n/a",
+   "sev": "SEV-001136",
+   "title": "SEV-001136",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=c8b12577-7bdd-f111-84e8-70a8a556304d",
+   "at": "2026-12-03T21:22:31+00:00"
+  },
+  {
+   "type": "expired",
+   "detail": "expired 4/12/2026",
+   "sev": "SEV-000565",
+   "title": "SEV-000565",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=844fd004-f092-ee11-be37-00224893b94f",
+   "at": "2026-12-03T21:22:31+00:00"
+  },
+  {
+   "type": "expired",
+   "detail": "expired 4/12/2026",
+   "sev": "SEV-000566",
+   "title": "SEV-000566",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=f2d2bb18-f292-ee11-be37-00224893b991",
+   "at": "2026-12-03T21:22:31+00:00"
+  },
+  {
+   "type": "expired",
+   "detail": "expired 4/12/2026",
+   "sev": "SEV-000567",
+   "title": "SEV-000567",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=df299f20-2c93-ee11-be37-00224810679d",
+   "at": "2026-12-03T21:22:31+00:00"
+  },
   {
    "at": "2026-12-01T10:26:23+00:00",
    "detail": "a model report is now in force \u2014 SYDNEY AVV PTY LTD; a workshop can build it now",
@@ -474,41 +506,19 @@
    "title": "SEV-000033",
    "type": "updated",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=fbe20c08-3015-ec11-a313-0050569ede77"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: Mercedes-Benz -> n/a; Model: 230 -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000034",
-   "title": "SEV-000034",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=fd799c45-3015-ec11-a313-0050569ede77"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: Toyota -> n/a; Model: Hiace -> n/a; Category: MD1 - Light Omnibus -> n/a",
-   "sev": "SEV-000035",
-   "title": "SEV-000035",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=a1320618-f915-ec11-a313-0050569ede77"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: MITSUBISHI -> n/a; Model: Pajero Mini -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000036",
-   "title": "SEV-000036",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=48b9afda-fa15-ec11-a313-0050569ede77"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: Toyota -> n/a; Model: Hiace -> n/a; Category: MB - Forward-Control Passenger Vehicle -> n/a",
-   "sev": "SEV-000037",
-   "title": "SEV-000037",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=524e770c-fb15-ec11-a313-0050569ede77"
   }
  ],
  "entries": [
+  {
+   "sev": "SEV-001136",
+   "expiry_iso": "2029-12-03",
+   "status": "in_force",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=c8b12577-7bdd-f111-84e8-70a8a556304d",
+   "criterion": "Environmental Criterion",
+   "variant": "ALL",
+   "first_seen": "2026-12-03T21:22:31+00:00",
+   "is_new": true
+  },
   {
    "sev": "SEV-001134",
    "expiry_iso": "2029-11-28",
@@ -11567,7 +11577,7 @@
   {
    "sev": "SEV-000567",
    "expiry_iso": "2026-12-04",
-   "status": "in_force",
+   "status": "expired",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=df299f20-2c93-ee11-be37-00224810679d",
    "criterion": "Performance Criterion",
    "variant": "ALL",
@@ -11579,13 +11589,12 @@
      "status": "In Force",
      "website": null
     }
-   ],
-   "expiring_soon": true
+   ]
   },
   {
    "sev": "SEV-000566",
    "expiry_iso": "2026-12-04",
-   "status": "in_force",
+   "status": "expired",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=f2d2bb18-f292-ee11-be37-00224893b991",
    "criterion": "Environmental Criterion",
    "variant": "ALL",
@@ -11597,13 +11606,12 @@
      "status": "In Force",
      "website": null
     }
-   ],
-   "expiring_soon": true
+   ]
   },
   {
    "sev": "SEV-000565",
    "expiry_iso": "2026-12-04",
-   "status": "in_force",
+   "status": "expired",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=844fd004-f092-ee11-be37-00224893b94f",
    "criterion": "Rarity Criterion",
    "variant": "Murcielago",
@@ -11616,8 +11624,7 @@
      "status": "In Force",
      "website": null
     }
-   ],
-   "expiring_soon": true
+   ]
   },
   {
    "sev": "SEV-000564",

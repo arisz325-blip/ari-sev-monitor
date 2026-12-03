@@ -18501,7 +18501,7 @@
     }
    ],
    "sev": "SEV-000565",
-   "status": "in_force",
+   "status": "expired",
    "title": "SEV-000565",
    "under_review": false,
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=844fd004-f092-ee11-be37-00224893b94f",
@@ -18536,7 +18536,7 @@
     }
    ],
    "sev": "SEV-000566",
-   "status": "in_force",
+   "status": "expired",
    "title": "SEV-000566",
    "under_review": false,
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=f2d2bb18-f292-ee11-be37-00224893b991",
@@ -18570,7 +18570,7 @@
     }
    ],
    "sev": "SEV-000567",
-   "status": "in_force",
+   "status": "expired",
    "title": "SEV-000567",
    "under_review": false,
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=df299f20-2c93-ee11-be37-00224810679d",
@@ -39831,6 +39831,31 @@
    "variant": "ALL",
    "variant_details": "Prius Alpha ZVW40 and ZVW41 model codes fitted with Welcab swivel seat mobility features ONLY"
   },
+  "SEV-001136": {
+   "build_from": null,
+   "build_from_iso": null,
+   "build_range": "01/2016 - 06/2018",
+   "build_to": null,
+   "build_to_iso": null,
+   "category": "",
+   "criterion": "Environmental Criterion",
+   "detailed": true,
+   "expiry": "3/12/2029",
+   "expiry_iso": "2029-12-03",
+   "first_seen": "2026-12-03T21:22:31+00:00",
+   "has_report": false,
+   "id": "c8b12577-7bdd-f111-84e8-70a8a556304d",
+   "make": "",
+   "model": "",
+   "model_code": "",
+   "reports": [],
+   "sev": "SEV-001136",
+   "status": "in_force",
+   "title": "SEV-001136",
+   "under_review": false,
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=c8b12577-7bdd-f111-84e8-70a8a556304d",
+   "variant": "ALL"
+  },
   "SEV-001137": {
    "build_from": null,
    "build_from_iso": null,
@@ -40099,8 +40124,40 @@
    "variant": "ALL"
   }
  },
- "last_run": "2026-12-02T17:16:30+00:00",
+ "last_run": "2026-12-03T21:22:31+00:00",
  "recent_events": [
+  {
+   "at": "2026-12-03T21:22:31+00:00",
+   "detail": "? - no end date \u00b7 category n/a",
+   "sev": "SEV-001136",
+   "title": "SEV-001136",
+   "type": "new",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=c8b12577-7bdd-f111-84e8-70a8a556304d"
+  },
+  {
+   "at": "2026-12-03T21:22:31+00:00",
+   "detail": "expired 4/12/2026",
+   "sev": "SEV-000565",
+   "title": "SEV-000565",
+   "type": "expired",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=844fd004-f092-ee11-be37-00224893b94f"
+  },
+  {
+   "at": "2026-12-03T21:22:31+00:00",
+   "detail": "expired 4/12/2026",
+   "sev": "SEV-000566",
+   "title": "SEV-000566",
+   "type": "expired",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=f2d2bb18-f292-ee11-be37-00224893b991"
+  },
+  {
+   "at": "2026-12-03T21:22:31+00:00",
+   "detail": "expired 4/12/2026",
+   "sev": "SEV-000567",
+   "title": "SEV-000567",
+   "type": "expired",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=df299f20-2c93-ee11-be37-00224810679d"
+  },
   {
    "at": "2026-12-01T10:26:23+00:00",
    "detail": "a model report is now in force \u2014 SYDNEY AVV PTY LTD; a workshop can build it now",
@@ -41668,38 +41725,6 @@
    "title": "SEV-000173",
    "type": "updated",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=ae274948-a77d-ec11-a307-0050569e60b7"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: NISSAN -> n/a; Model: NOTE -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000174",
-   "title": "SEV-000174",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=8df418d9-c27f-ec11-a31a-0050569ede77"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: NISSAN -> n/a; Model: FUGA HYBRID -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000175",
-   "title": "SEV-000175",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=6d0fdd99-c37f-ec11-a31a-0050569ede77"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: Toyota -> n/a; Model: Alphard/Vellfire -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000176",
-   "title": "SEV-000176",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=4f62ce91-0380-ec11-a307-0050569e60b7"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: NISSAN -> n/a; Model: LIFECARE -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000177",
-   "title": "SEV-000177",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=0d313591-f083-ec11-a31a-0050569ede77"
   }
  ],
  "reports": {
