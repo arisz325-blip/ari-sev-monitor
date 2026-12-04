@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-03T21:22:31+00:00",
- "started_at": "2026-12-03T21:21:13+00:00",
+ "generated_at": "2026-12-04T10:57:04+00:00",
+ "started_at": "2026-12-04T10:56:13+00:00",
  "source": {
   "name": "SEVs Register (ROVER)",
   "list_url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVApprovals"
  },
  "counts": {
-  "total": 1141,
-  "in_force": 576,
+  "total": 1145,
+  "in_force": 580,
   "expired": 565,
   "under_review": 0,
-  "new_recent": 16,
+  "new_recent": 20,
   "expiring_soon": 28,
-  "with_report": 378,
-  "without_report": 198,
-  "model_reports": 1028
+  "with_report": 379,
+  "without_report": 201,
+  "model_reports": 1030
  },
  "makes": [],
  "recent_days": 30,
@@ -30,34 +30,74 @@
   {
    "type": "new",
    "detail": "? - no end date \u00b7 category n/a",
-   "sev": "SEV-001136",
-   "title": "SEV-001136",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=c8b12577-7bdd-f111-84e8-70a8a556304d",
-   "at": "2026-12-03T21:22:31+00:00"
+   "sev": "SEV-001147",
+   "title": "SEV-001147",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=8eb79ffd-75ef-f111-84e9-7ced8da2213e",
+   "at": "2026-12-04T10:57:04+00:00"
   },
   {
-   "type": "expired",
+   "type": "new",
+   "detail": "? - no end date \u00b7 category n/a",
+   "sev": "SEV-001148",
+   "title": "SEV-001148",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=01b99ffd-75ef-f111-84e9-7ced8da2213e",
+   "at": "2026-12-04T10:57:04+00:00"
+  },
+  {
+   "type": "new",
+   "detail": "? - no end date \u00b7 category n/a",
+   "sev": "SEV-001149",
+   "title": "SEV-001149",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=7040f23f-76ef-f111-84e9-7ced8da2213e",
+   "at": "2026-12-04T10:57:04+00:00"
+  },
+  {
+   "type": "new",
+   "detail": "? - no end date \u00b7 category n/a",
+   "sev": "SEV-001150",
+   "title": "SEV-001150",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=a28f3ac4-9aef-f111-84e7-7c1e52631622",
+   "at": "2026-12-04T10:57:04+00:00"
+  },
+  {
+   "type": "report_added",
+   "detail": "a model report is now in force \u2014 Allied Vehicles Ltd; a workshop can build it now",
+   "sev": "SEV-001028",
+   "title": "SEV-001028",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=c4f2b545-e50a-f111-8406-6045bde6599c",
+   "at": "2026-12-04T10:57:04+00:00"
+  },
+  {
+   "at": "2026-12-03T21:22:31+00:00",
+   "detail": "? - no end date \u00b7 category n/a",
+   "sev": "SEV-001136",
+   "title": "SEV-001136",
+   "type": "new",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=c8b12577-7bdd-f111-84e8-70a8a556304d"
+  },
+  {
+   "at": "2026-12-03T21:22:31+00:00",
    "detail": "expired 4/12/2026",
    "sev": "SEV-000565",
    "title": "SEV-000565",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=844fd004-f092-ee11-be37-00224893b94f",
-   "at": "2026-12-03T21:22:31+00:00"
+   "type": "expired",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=844fd004-f092-ee11-be37-00224893b94f"
   },
   {
-   "type": "expired",
+   "at": "2026-12-03T21:22:31+00:00",
    "detail": "expired 4/12/2026",
    "sev": "SEV-000566",
    "title": "SEV-000566",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=f2d2bb18-f292-ee11-be37-00224893b991",
-   "at": "2026-12-03T21:22:31+00:00"
+   "type": "expired",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=f2d2bb18-f292-ee11-be37-00224893b991"
   },
   {
-   "type": "expired",
+   "at": "2026-12-03T21:22:31+00:00",
    "detail": "expired 4/12/2026",
    "sev": "SEV-000567",
    "title": "SEV-000567",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=df299f20-2c93-ee11-be37-00224810679d",
-   "at": "2026-12-03T21:22:31+00:00"
+   "type": "expired",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=df299f20-2c93-ee11-be37-00224810679d"
   },
   {
    "at": "2026-12-01T10:26:23+00:00",
@@ -466,49 +506,56 @@
    "title": "SEV-000028",
    "type": "updated",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=f143efef-2e15-ec11-a313-0050569ede77"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: NISSAN -> n/a; Model: GT-R -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000029",
-   "title": "SEV-000029",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=9e69de5d-2f15-ec11-a313-0050569ede77"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: SUBARU -> n/a; Model: Forester -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000030",
-   "title": "SEV-000030",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=d7394d9d-2f15-ec11-a313-0050569ede77"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: SUBARU -> n/a; Model: Forester -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000031",
-   "title": "SEV-000031",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=093a4d9d-2f15-ec11-a313-0050569ede77"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: Toyota -> n/a; Model: Aristo -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000032",
-   "title": "SEV-000032",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=026cbbda-2f15-ec11-a313-0050569ede77"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: Toyota -> n/a; Model: Altezza RS200 -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000033",
-   "title": "SEV-000033",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=fbe20c08-3015-ec11-a313-0050569ede77"
   }
  ],
  "entries": [
+  {
+   "sev": "SEV-001150",
+   "expiry_iso": "2029-12-03",
+   "status": "in_force",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=a28f3ac4-9aef-f111-84e7-7c1e52631622",
+   "criterion": "Left-Hand Drive Criterion",
+   "variant": "ALL",
+   "variant_details": "GMT K2XL variant within nominated build date range",
+   "first_seen": "2026-12-04T10:57:04+00:00",
+   "is_new": true
+  },
+  {
+   "sev": "SEV-001149",
+   "expiry_iso": "2029-12-03",
+   "status": "in_force",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=7040f23f-76ef-f111-84e9-7ced8da2213e",
+   "criterion": "Environmental Criterion",
+   "variant": "ALL",
+   "variant_details": "LEXUS RX 450h + (PHEV) variants of model code AALH16R-AWXGB and within nominated build date range ONLY",
+   "notes": "This RVSA SEV Register listing is for LEXUS RX 450h + (PHEV) variants of model code AALH16R-AWXGB and within nominated build date range ONLY",
+   "first_seen": "2026-12-04T10:57:04+00:00",
+   "is_new": true
+  },
+  {
+   "sev": "SEV-001148",
+   "expiry_iso": "2029-12-03",
+   "status": "in_force",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=01b99ffd-75ef-f111-84e9-7ced8da2213e",
+   "criterion": "Performance Criterion",
+   "variant": "R8 Coupe",
+   "variant_details": "AUDI R8 4S series Coupe",
+   "notes": "This RVSA SEVs Register listing is for the AUDI R8 4S series Coupe of the nominated build-date range ONLY",
+   "first_seen": "2026-12-04T10:57:04+00:00",
+   "is_new": true
+  },
+  {
+   "sev": "SEV-001147",
+   "expiry_iso": "2029-12-03",
+   "status": "in_force",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=8eb79ffd-75ef-f111-84e9-7ced8da2213e",
+   "criterion": "Performance Criterion",
+   "variant": "R8 Spyder",
+   "variant_details": "AUDI R8 4S series Spyder (convertible).",
+   "notes": "This RVSA SEVs Register listing is for the AUDI R8 4S series Spyder (convertible) of the nomination build-date range ONLY.",
+   "first_seen": "2026-12-04T10:57:04+00:00",
+   "is_new": true
+  },
   {
    "sev": "SEV-001136",
    "expiry_iso": "2029-12-03",
@@ -2093,7 +2140,16 @@
    "criterion": "Mobility Criterion",
    "variant": "INDEPENDENCE",
    "variant_details": "ANXN Ford BJFA1TAYF Independence with 2 - 8 SEATS | 1 - 2 WHEELCHAIRS",
-   "notes": "This Register listing is for the Allied Vehicles ANXN Ford BJFA1TAYF Independence with fitted with mobility features - 2 - 8 SEATS | 1 - 2 WHEELCHAIRS ONLY"
+   "notes": "This Register listing is for the Allied Vehicles ANXN Ford BJFA1TAYF Independence with fitted with mobility features - 2 - 8 SEATS | 1 - 2 WHEELCHAIRS ONLY",
+   "has_report": true,
+   "reports": [
+    {
+     "mre": "MRE-001029",
+     "holder": "Allied Vehicles Ltd",
+     "status": "In Force",
+     "website": "https://alliedvehiclesgroup.com/"
+    }
+   ]
   },
   {
    "sev": "SEV-001027",
@@ -9370,6 +9426,12 @@
    "variant_details": "1.8 litre hybrid AWD wagon (ZWE214W, ZWE215W)",
    "has_report": true,
    "reports": [
+    {
+     "mre": "MRE-001030",
+     "holder": "ORACLE CERTIFICATION PTY. LTD.",
+     "status": "In Force",
+     "website": null
+    },
     {
      "mre": "MRE-000959",
      "holder": "SHUI MIR PTY LTD",
