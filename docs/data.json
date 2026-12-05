@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T10:57:04+00:00",
- "started_at": "2026-12-04T10:56:13+00:00",
+ "generated_at": "2026-12-05T03:22:29+00:00",
+ "started_at": "2026-12-05T03:21:32+00:00",
  "source": {
   "name": "SEVs Register (ROVER)",
   "list_url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVApprovals"
@@ -10,7 +10,7 @@
   "in_force": 580,
   "expired": 565,
   "under_review": 0,
-  "new_recent": 20,
+  "new_recent": 16,
   "expiring_soon": 28,
   "with_report": 379,
   "without_report": 201,
@@ -28,44 +28,44 @@
  },
  "recent_events": [
   {
-   "type": "new",
+   "at": "2026-12-04T10:57:04+00:00",
    "detail": "? - no end date \u00b7 category n/a",
    "sev": "SEV-001147",
    "title": "SEV-001147",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=8eb79ffd-75ef-f111-84e9-7ced8da2213e",
-   "at": "2026-12-04T10:57:04+00:00"
+   "type": "new",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=8eb79ffd-75ef-f111-84e9-7ced8da2213e"
   },
   {
-   "type": "new",
+   "at": "2026-12-04T10:57:04+00:00",
    "detail": "? - no end date \u00b7 category n/a",
    "sev": "SEV-001148",
    "title": "SEV-001148",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=01b99ffd-75ef-f111-84e9-7ced8da2213e",
-   "at": "2026-12-04T10:57:04+00:00"
+   "type": "new",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=01b99ffd-75ef-f111-84e9-7ced8da2213e"
   },
   {
-   "type": "new",
+   "at": "2026-12-04T10:57:04+00:00",
    "detail": "? - no end date \u00b7 category n/a",
    "sev": "SEV-001149",
    "title": "SEV-001149",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=7040f23f-76ef-f111-84e9-7ced8da2213e",
-   "at": "2026-12-04T10:57:04+00:00"
+   "type": "new",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=7040f23f-76ef-f111-84e9-7ced8da2213e"
   },
   {
-   "type": "new",
+   "at": "2026-12-04T10:57:04+00:00",
    "detail": "? - no end date \u00b7 category n/a",
    "sev": "SEV-001150",
    "title": "SEV-001150",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=a28f3ac4-9aef-f111-84e7-7c1e52631622",
-   "at": "2026-12-04T10:57:04+00:00"
+   "type": "new",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=a28f3ac4-9aef-f111-84e7-7c1e52631622"
   },
   {
-   "type": "report_added",
+   "at": "2026-12-04T10:57:04+00:00",
    "detail": "a model report is now in force \u2014 Allied Vehicles Ltd; a workshop can build it now",
    "sev": "SEV-001028",
    "title": "SEV-001028",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=c4f2b545-e50a-f111-8406-6045bde6599c",
-   "at": "2026-12-04T10:57:04+00:00"
+   "type": "report_added",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=c4f2b545-e50a-f111-8406-6045bde6599c"
   },
   {
    "at": "2026-12-03T21:22:31+00:00",
@@ -704,8 +704,7 @@
    "variant": "S 580 E PHEV",
    "variant_details": "Mercedes-Benz S 580 E PHEV with model code 223169 ONLY",
    "notes": "This SEVs Register listing is for Mercedes-Benz S 580 E PHEV with model code 223169 ONLY",
-   "first_seen": "2026-11-05T02:02:38+00:00",
-   "is_new": true
+   "first_seen": "2026-11-05T02:02:38+00:00"
   },
   {
    "sev": "SEV-001132",
@@ -716,8 +715,7 @@
    "variant": "S 450 E PHEV",
    "variant_details": "Mercedes-Benz S 450 PHEV of model codes 223066 and 223166 ONLY",
    "notes": "This SEVs Register listing is for Mercedes-Benz S 450 PHEV of model codes 223066 and 223166 ONLY",
-   "first_seen": "2026-11-05T02:02:38+00:00",
-   "is_new": true
+   "first_seen": "2026-11-05T02:02:38+00:00"
   },
   {
    "sev": "SEV-001131",
@@ -728,8 +726,7 @@
    "variant": "S 63 E PHEV",
    "variant_details": "Mercedes-Benz S63 E PHEV of model code 223182 ONLY",
    "notes": "This SEVs Register listing is for Mercedes-Benz S63 E PHEV of model code 223182 ONLY",
-   "first_seen": "2026-11-05T02:02:38+00:00",
-   "is_new": true
+   "first_seen": "2026-11-05T02:02:38+00:00"
   },
   {
    "sev": "SEV-001130",
@@ -740,8 +737,7 @@
    "variant": "HONDA CIVIC TYPE R EP3",
    "variant_details": "2 DOOR EP3 HATCHBACK K20A MOTOR",
    "notes": "This SEVs Register listing is for Honda Civic Type R 2-door hatchback EP3 series vehicles fitted with K20A engine ONLY",
-   "first_seen": "2026-11-05T02:02:38+00:00",
-   "is_new": true
+   "first_seen": "2026-11-05T02:02:38+00:00"
   },
   {
    "sev": "SEV-001129",
