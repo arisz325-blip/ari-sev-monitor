@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T03:01:36+00:00",
- "started_at": "2026-12-07T03:00:41+00:00",
+ "generated_at": "2026-12-08T07:26:27+00:00",
+ "started_at": "2026-12-08T07:25:35+00:00",
  "source": {
   "name": "SEVs Register (ROVER)",
   "list_url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVApprovals"
@@ -28,36 +28,36 @@
  },
  "recent_events": [
   {
-   "type": "new",
+   "at": "2026-12-07T03:01:36+00:00",
    "detail": "? - no end date \u00b7 category n/a",
    "sev": "SEV-001135",
    "title": "SEV-001135",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=7d625828-7bdd-f111-84e8-70a8a556304d",
-   "at": "2026-12-07T03:01:36+00:00"
+   "type": "new",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=7d625828-7bdd-f111-84e8-70a8a556304d"
   },
   {
-   "type": "under_review",
+   "at": "2026-12-07T03:01:36+00:00",
    "detail": "the entry may be varied or removed",
    "sev": "SEV-001106",
    "title": "SEV-001106",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=66fe0675-c4a5-f111-b8dd-7ced8d331b87",
-   "at": "2026-12-07T03:01:36+00:00"
+   "type": "under_review",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=66fe0675-c4a5-f111-b8dd-7ced8d331b87"
   },
   {
-   "type": "expired",
+   "at": "2026-12-07T03:01:36+00:00",
    "detail": "expired 7/12/2026",
    "sev": "SEV-000568",
    "title": "SEV-000568",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=b39e7c7f-8395-ee11-be37-00224892b306",
-   "at": "2026-12-07T03:01:36+00:00"
+   "type": "expired",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=b39e7c7f-8395-ee11-be37-00224892b306"
   },
   {
-   "type": "expired",
+   "at": "2026-12-07T03:01:36+00:00",
    "detail": "expired 7/12/2026",
    "sev": "SEV-000569",
    "title": "SEV-000569",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=5bdeef36-8595-ee11-be37-00224892b306",
-   "at": "2026-12-07T03:01:36+00:00"
+   "type": "expired",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=5bdeef36-8595-ee11-be37-00224892b306"
   },
   {
    "at": "2026-12-04T10:57:04+00:00",
