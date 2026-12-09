@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-08T07:26:27+00:00",
- "started_at": "2026-12-08T07:25:35+00:00",
+ "generated_at": "2026-12-09T06:29:01+00:00",
+ "started_at": "2026-12-09T06:28:04+00:00",
  "source": {
   "name": "SEVs Register (ROVER)",
   "list_url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVApprovals"
  },
  "counts": {
-  "total": 1146,
-  "in_force": 579,
+  "total": 1148,
+  "in_force": 581,
   "expired": 567,
   "under_review": 1,
-  "new_recent": 17,
+  "new_recent": 19,
   "expiring_soon": 26,
-  "with_report": 378,
-  "without_report": 201,
-  "model_reports": 1030
+  "with_report": 379,
+  "without_report": 202,
+  "model_reports": 1031
  },
  "makes": [],
  "recent_days": 30,
@@ -27,6 +27,30 @@
   "categories": []
  },
  "recent_events": [
+  {
+   "type": "new",
+   "detail": "? - no end date \u00b7 category n/a",
+   "sev": "SEV-001151",
+   "title": "SEV-001151",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=fcd3a37e-69f3-f111-84eb-7ced8da22df9",
+   "at": "2026-12-09T06:29:01+00:00"
+  },
+  {
+   "type": "new",
+   "detail": "? - no end date \u00b7 category n/a",
+   "sev": "SEV-001152",
+   "title": "SEV-001152",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=8b8daeb4-69f3-f111-84eb-7ced8da22df9",
+   "at": "2026-12-09T06:29:01+00:00"
+  },
+  {
+   "type": "report_added",
+   "detail": "a model report is now in force \u2014 SYDNEY AVV PTY LTD; a workshop can build it now",
+   "sev": "SEV-001145",
+   "title": "SEV-001145",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=6e112ad8-c9e3-f111-84ea-7ced8da22d99",
+   "at": "2026-12-09T06:29:01+00:00"
+  },
   {
    "at": "2026-12-07T03:01:36+00:00",
    "detail": "? - no end date \u00b7 category n/a",
@@ -482,33 +506,33 @@
    "title": "SEV-000021",
    "type": "updated",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=ebc23774-4311-ec11-a313-0050569ede77"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: SUBARU -> n/a; Model: Impreza  WRX -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000022",
-   "title": "SEV-000022",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=1dc33774-4311-ec11-a313-0050569ede77"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: SUBARU -> n/a; Model: Impreza  WRX -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000023",
-   "title": "SEV-000023",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=4fc33774-4311-ec11-a313-0050569ede77"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: KTM -> n/a; Model: X-BOW -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000024",
-   "title": "SEV-000024",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=353c0680-5514-ec11-a301-0050569e60b7"
   }
  ],
  "entries": [
+  {
+   "sev": "SEV-001152",
+   "expiry_iso": "2029-12-08",
+   "status": "in_force",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=8b8daeb4-69f3-f111-84eb-7ced8da22df9",
+   "criterion": "Left-Hand Drive Criterion",
+   "variant": "RUMBLE BEE",
+   "variant_details": "RAM 1500 Rumble Bee identifiable by wider track (and body) full-time single-speed transfer case, Dana 60 rear axle.",
+   "notes": "This RVSA SEV Register listing is for the RAM 1500 Rumble Bee in NB1 category and of the nominated build date range ONLY",
+   "first_seen": "2026-12-09T06:29:01+00:00",
+   "is_new": true
+  },
+  {
+   "sev": "SEV-001151",
+   "expiry_iso": "2029-12-08",
+   "status": "in_force",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=fcd3a37e-69f3-f111-84eb-7ced8da22df9",
+   "criterion": "Left-Hand Drive Criterion",
+   "variant": "TRX",
+   "variant_details": "RAM 1500 TRX NB1 category vehicle fitted with the supercharged 6.2L HEMI V8 engine ONLY",
+   "notes": "This SEVs Register listing is for RAM 1500 TRX NB1 category vehicle fitted with the supercharged 6.2L HEMI V8 engine from the nominated build date range ONLY",
+   "first_seen": "2026-12-09T06:29:01+00:00",
+   "is_new": true
+  },
   {
    "sev": "SEV-001135",
    "expiry_iso": "2029-12-06",
@@ -611,6 +635,15 @@
    "variant_details": "Mercedes-Benz E300 de / E350 de variants of model code 213016 / 213016C being diesel PHEV drivetrain ONLY",
    "notes": "This RVSA SEV Register entry is for Mercedes-Benz E300 de / E350 de variants of model code 213016 / 213016C being diesel PHEV drivetrain ONLY",
    "first_seen": "2026-11-20T02:53:18+00:00",
+   "has_report": true,
+   "reports": [
+    {
+     "mre": "MRE-001031",
+     "holder": "SYDNEY AVV PTY LTD",
+     "status": "In Force",
+     "website": "https://app.comptune.com.au"
+    }
+   ],
    "is_new": true
   },
   {
