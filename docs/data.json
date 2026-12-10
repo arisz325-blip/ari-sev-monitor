@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T06:29:01+00:00",
- "started_at": "2026-12-09T06:28:04+00:00",
+ "generated_at": "2026-12-10T10:12:28+00:00",
+ "started_at": "2026-12-10T10:10:50+00:00",
  "source": {
   "name": "SEVs Register (ROVER)",
   "list_url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVApprovals"
@@ -11,10 +11,10 @@
   "expired": 567,
   "under_review": 1,
   "new_recent": 19,
-  "expiring_soon": 26,
-  "with_report": 379,
-  "without_report": 202,
-  "model_reports": 1031
+  "expiring_soon": 29,
+  "with_report": 380,
+  "without_report": 201,
+  "model_reports": 1032
  },
  "makes": [],
  "recent_days": 30,
@@ -28,28 +28,36 @@
  },
  "recent_events": [
   {
-   "type": "new",
+   "type": "report_added",
+   "detail": "a model report is now in force \u2014 SYDNEY AVV PTY LTD; a workshop can build it now",
+   "sev": "SEV-001149",
+   "title": "SEV-001149",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=7040f23f-76ef-f111-84e9-7ced8da2213e",
+   "at": "2026-12-10T10:12:28+00:00"
+  },
+  {
+   "at": "2026-12-09T06:29:01+00:00",
    "detail": "? - no end date \u00b7 category n/a",
    "sev": "SEV-001151",
    "title": "SEV-001151",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=fcd3a37e-69f3-f111-84eb-7ced8da22df9",
-   "at": "2026-12-09T06:29:01+00:00"
+   "type": "new",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=fcd3a37e-69f3-f111-84eb-7ced8da22df9"
   },
   {
-   "type": "new",
+   "at": "2026-12-09T06:29:01+00:00",
    "detail": "? - no end date \u00b7 category n/a",
    "sev": "SEV-001152",
    "title": "SEV-001152",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=8b8daeb4-69f3-f111-84eb-7ced8da22df9",
-   "at": "2026-12-09T06:29:01+00:00"
+   "type": "new",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=8b8daeb4-69f3-f111-84eb-7ced8da22df9"
   },
   {
-   "type": "report_added",
+   "at": "2026-12-09T06:29:01+00:00",
    "detail": "a model report is now in force \u2014 SYDNEY AVV PTY LTD; a workshop can build it now",
    "sev": "SEV-001145",
    "title": "SEV-001145",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=6e112ad8-c9e3-f111-84ea-7ced8da22d99",
-   "at": "2026-12-09T06:29:01+00:00"
+   "type": "report_added",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=6e112ad8-c9e3-f111-84ea-7ced8da22d99"
   },
   {
    "at": "2026-12-07T03:01:36+00:00",
@@ -498,14 +506,6 @@
    "title": "SEV-000020",
    "type": "updated",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=b9c23774-4311-ec11-a313-0050569ede77"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: SUBARU -> n/a; Model: Impreza  WRX -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000021",
-   "title": "SEV-000021",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=ebc23774-4311-ec11-a313-0050569ede77"
   }
  ],
  "entries": [
@@ -566,6 +566,15 @@
    "variant_details": "LEXUS RX 450h + (PHEV) variants of model code AALH16R-AWXGB and within nominated build date range ONLY",
    "notes": "This RVSA SEV Register listing is for LEXUS RX 450h + (PHEV) variants of model code AALH16R-AWXGB and within nominated build date range ONLY",
    "first_seen": "2026-12-04T10:57:04+00:00",
+   "has_report": true,
+   "reports": [
+    {
+     "mre": "MRE-001032",
+     "holder": "SYDNEY AVV PTY LTD",
+     "status": "In Force",
+     "website": "https://app.comptune.com.au"
+    }
+   ],
    "is_new": true
   },
   {
@@ -11151,7 +11160,8 @@
      "status": "In Force",
      "website": null
     }
-   ]
+   ],
+   "expiring_soon": true
   },
   {
    "sev": "SEV-000597",
@@ -11168,7 +11178,8 @@
      "status": "In Force",
      "website": "https://www.pagani.com"
     }
-   ]
+   ],
+   "expiring_soon": true
   },
   {
    "sev": "SEV-000596",
@@ -11176,7 +11187,8 @@
    "status": "in_force",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=e55e4c4b-05f7-ee11-a1fe-00224898dfa0",
    "criterion": "Performance Criterion",
-   "variant": "M140i F21 3 Door Hatchback"
+   "variant": "M140i F21 3 Door Hatchback",
+   "expiring_soon": true
   },
   {
    "sev": "SEV-000595",
@@ -14759,7 +14771,7 @@
     {
      "mre": "MRE-000301",
      "holder": "PERFORMAX INTERNATIONAL PTY LTD",
-     "status": "In Force",
+     "status": "Revoked",
      "website": "www.performax.com.au"
     }
    ]

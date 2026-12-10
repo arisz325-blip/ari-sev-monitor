@@ -12376,7 +12376,7 @@
      "compliance": "Complies",
      "holder": "PERFORMAX INTERNATIONAL PTY LTD",
      "mre": "MRE-000301",
-     "status": "In Force",
+     "status": "Revoked",
      "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/ModelReportDetails/?id=1264f00b-fd1a-ee11-8f6d-002248933225",
      "website": "www.performax.com.au"
     }
@@ -40242,13 +40242,22 @@
    "expiry": "3/12/2029",
    "expiry_iso": "2029-12-03",
    "first_seen": "2026-12-04T10:57:04+00:00",
-   "has_report": false,
+   "has_report": true,
    "id": "7040f23f-76ef-f111-84e9-7ced8da2213e",
    "make": "",
    "model": "",
    "model_code": "",
    "notes": "This RVSA SEV Register listing is for LEXUS RX 450h + (PHEV) variants of model code AALH16R-AWXGB and within nominated build date range ONLY",
-   "reports": [],
+   "reports": [
+    {
+     "compliance": "Complies",
+     "holder": "SYDNEY AVV PTY LTD",
+     "mre": "MRE-001032",
+     "status": "In Force",
+     "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/ModelReportDetails/?id=9400d2cd-31f4-f111-84eb-000d3acaf0b6",
+     "website": "https://app.comptune.com.au"
+    }
+   ],
    "sev": "SEV-001149",
    "status": "in_force",
    "title": "SEV-001149",
@@ -40338,8 +40347,16 @@
    "variant_details": "RAM 1500 Rumble Bee identifiable by wider track (and body) full-time single-speed transfer case, Dana 60 rear axle."
   }
  },
- "last_run": "2026-12-09T06:29:01+00:00",
+ "last_run": "2026-12-10T10:12:28+00:00",
  "recent_events": [
+  {
+   "at": "2026-12-10T10:12:28+00:00",
+   "detail": "a model report is now in force \u2014 SYDNEY AVV PTY LTD; a workshop can build it now",
+   "sev": "SEV-001149",
+   "title": "SEV-001149",
+   "type": "report_added",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=7040f23f-76ef-f111-84e9-7ced8da2213e"
+  },
   {
    "at": "2026-12-09T06:29:01+00:00",
    "detail": "? - no end date \u00b7 category n/a",
@@ -41931,14 +41948,6 @@
    "title": "SEV-000160",
    "type": "updated",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=1acfd166-575d-ec11-a318-0050569ede77"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: Toyota -> n/a; Model: C-HR -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000161",
-   "title": "SEV-000161",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=50cfd166-575d-ec11-a318-0050569ede77"
   }
  ],
  "reports": {
@@ -47173,7 +47182,7 @@
    "make": "",
    "model": "",
    "mre": "MRE-000301",
-   "report_status": "In Force",
+   "report_status": "Revoked",
    "sev": [
     "SEV-000395"
    ],
@@ -57260,7 +57269,7 @@
    "website": "https://www.mdlreports.com.au"
   },
   "MRE-000881": {
-   "build_range": "1/2019 to current",
+   "build_range": "1/2021 to current",
    "category": "",
    "compliance": "Complies",
    "holder": "US AUTOS COMPLIANCE PTY LTD",
@@ -59913,6 +59922,24 @@
    ],
    "subtype": "Specialist and Enthusiast Vehicles",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/ModelReportDetails/?id=0cdab70c-42f3-f111-84eb-000d3a6a7a1d",
+   "website": "https://app.comptune.com.au"
+  },
+  "MRE-001032": {
+   "build_range": "11/2022 - 2/2025",
+   "category": "",
+   "compliance": "Complies",
+   "holder": "SYDNEY AVV PTY LTD",
+   "id": "9400d2cd-31f4-f111-84eb-000d3acaf0b6",
+   "linked": true,
+   "make": "",
+   "model": "",
+   "mre": "MRE-001032",
+   "report_status": "In Force",
+   "sev": [
+    "SEV-001149"
+   ],
+   "subtype": "Specialist and Enthusiast Vehicles",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/ModelReportDetails/?id=9400d2cd-31f4-f111-84eb-000d3acaf0b6",
    "website": "https://app.comptune.com.au"
   }
  },
