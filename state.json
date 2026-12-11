@@ -40345,10 +40345,80 @@
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=8b8daeb4-69f3-f111-84eb-7ced8da22df9",
    "variant": "RUMBLE BEE",
    "variant_details": "RAM 1500 Rumble Bee identifiable by wider track (and body) full-time single-speed transfer case, Dana 60 rear axle."
+  },
+  "SEV-001153": {
+   "build_from": null,
+   "build_from_iso": null,
+   "build_range": "06/2021 - 09/2021",
+   "build_to": null,
+   "build_to_iso": null,
+   "category": "",
+   "criterion": "Performance Criterion",
+   "detailed": true,
+   "expiry": "10/12/2029",
+   "expiry_iso": "2029-12-10",
+   "first_seen": "2026-12-11T11:25:00+00:00",
+   "has_report": false,
+   "id": "bc0f158d-fff4-f111-84e9-7c1e52631215",
+   "make": "",
+   "model": "",
+   "model_code": "",
+   "notes": "This RVSA SEVs Register listing is for Toyota GR86, of model code 3BA-ZN8. within nominated build date range ONLY.",
+   "reports": [],
+   "sev": "SEV-001153",
+   "status": "in_force",
+   "title": "SEV-001153",
+   "under_review": false,
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=bc0f158d-fff4-f111-84e9-7c1e52631215",
+   "variant": "ALL",
+   "variant_details": "Toyota GR86 of model code 3BA-ZN8 within nominated build date range ONLY."
+  },
+  "SEV-001154": {
+   "build_from": null,
+   "build_from_iso": null,
+   "build_range": "06/2021 - 09/2021",
+   "build_to": null,
+   "build_to_iso": null,
+   "category": "",
+   "criterion": "Performance Criterion",
+   "detailed": true,
+   "expiry": "10/12/2029",
+   "expiry_iso": "2029-12-10",
+   "first_seen": "2026-12-11T11:25:00+00:00",
+   "has_report": false,
+   "id": "51fb53bd-fff4-f111-84e9-7c1e52631215",
+   "make": "",
+   "model": "",
+   "model_code": "",
+   "notes": "This RVSA SEVs Register listing is for Subaru BRZ of 3BA-ZD8 model code from within nominated build date range ONLY",
+   "reports": [],
+   "sev": "SEV-001154",
+   "status": "in_force",
+   "title": "SEV-001154",
+   "under_review": false,
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=51fb53bd-fff4-f111-84e9-7c1e52631215",
+   "variant": "ALL",
+   "variant_details": "Subaru BRZ of 3BA-ZD8 model code from within nominated build date range ONLY"
   }
  },
- "last_run": "2026-12-10T10:12:28+00:00",
+ "last_run": "2026-12-11T11:25:00+00:00",
  "recent_events": [
+  {
+   "at": "2026-12-11T11:25:00+00:00",
+   "detail": "? - no end date \u00b7 category n/a",
+   "sev": "SEV-001153",
+   "title": "SEV-001153",
+   "type": "new",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=bc0f158d-fff4-f111-84e9-7c1e52631215"
+  },
+  {
+   "at": "2026-12-11T11:25:00+00:00",
+   "detail": "? - no end date \u00b7 category n/a",
+   "sev": "SEV-001154",
+   "title": "SEV-001154",
+   "type": "new",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=51fb53bd-fff4-f111-84e9-7c1e52631215"
+  },
   {
    "at": "2026-12-10T10:12:28+00:00",
    "detail": "a model report is now in force \u2014 SYDNEY AVV PTY LTD; a workshop can build it now",
@@ -41932,22 +42002,6 @@
    "title": "SEV-000158",
    "type": "updated",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=b4cbca2f-995c-ec11-a305-0050569e60b7"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: Toyota -> n/a; Model: CROWN -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000159",
-   "title": "SEV-000159",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=f7811f14-9b5c-ec11-a318-0050569ede77"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: Toyota -> n/a; Model: C-HR -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000160",
-   "title": "SEV-000160",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=1acfd166-575d-ec11-a318-0050569ede77"
   }
  ],
  "reports": {

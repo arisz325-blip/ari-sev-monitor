@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-10T10:12:28+00:00",
- "started_at": "2026-12-10T10:10:50+00:00",
+ "generated_at": "2026-12-11T11:25:00+00:00",
+ "started_at": "2026-12-11T11:24:07+00:00",
  "source": {
   "name": "SEVs Register (ROVER)",
   "list_url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVApprovals"
  },
  "counts": {
-  "total": 1148,
-  "in_force": 581,
+  "total": 1150,
+  "in_force": 583,
   "expired": 567,
   "under_review": 1,
-  "new_recent": 19,
+  "new_recent": 21,
   "expiring_soon": 29,
   "with_report": 380,
-  "without_report": 201,
+  "without_report": 203,
   "model_reports": 1032
  },
  "makes": [],
@@ -28,12 +28,28 @@
  },
  "recent_events": [
   {
-   "type": "report_added",
+   "type": "new",
+   "detail": "? - no end date \u00b7 category n/a",
+   "sev": "SEV-001153",
+   "title": "SEV-001153",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=bc0f158d-fff4-f111-84e9-7c1e52631215",
+   "at": "2026-12-11T11:25:00+00:00"
+  },
+  {
+   "type": "new",
+   "detail": "? - no end date \u00b7 category n/a",
+   "sev": "SEV-001154",
+   "title": "SEV-001154",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=51fb53bd-fff4-f111-84e9-7c1e52631215",
+   "at": "2026-12-11T11:25:00+00:00"
+  },
+  {
+   "at": "2026-12-10T10:12:28+00:00",
    "detail": "a model report is now in force \u2014 SYDNEY AVV PTY LTD; a workshop can build it now",
    "sev": "SEV-001149",
    "title": "SEV-001149",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=7040f23f-76ef-f111-84e9-7ced8da2213e",
-   "at": "2026-12-10T10:12:28+00:00"
+   "type": "report_added",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=7040f23f-76ef-f111-84e9-7ced8da2213e"
   },
   {
    "at": "2026-12-09T06:29:01+00:00",
@@ -490,25 +506,33 @@
    "title": "SEV-000018",
    "type": "updated",
    "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=55c23774-4311-ec11-a313-0050569ede77"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: SUBARU -> n/a; Model: Impreza  WRX -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000019",
-   "title": "SEV-000019",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=87c23774-4311-ec11-a313-0050569ede77"
-  },
-  {
-   "at": "2026-11-18T03:21:41+00:00",
-   "detail": "Make: SUBARU -> n/a; Model: Impreza  WRX -> n/a; Category: MA - Passenger Vehicle -> n/a",
-   "sev": "SEV-000020",
-   "title": "SEV-000020",
-   "type": "updated",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=b9c23774-4311-ec11-a313-0050569ede77"
   }
  ],
  "entries": [
+  {
+   "sev": "SEV-001154",
+   "expiry_iso": "2029-12-10",
+   "status": "in_force",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=51fb53bd-fff4-f111-84e9-7c1e52631215",
+   "criterion": "Performance Criterion",
+   "variant": "ALL",
+   "variant_details": "Subaru BRZ of 3BA-ZD8 model code from within nominated build date range ONLY",
+   "notes": "This RVSA SEVs Register listing is for Subaru BRZ of 3BA-ZD8 model code from within nominated build date range ONLY",
+   "first_seen": "2026-12-11T11:25:00+00:00",
+   "is_new": true
+  },
+  {
+   "sev": "SEV-001153",
+   "expiry_iso": "2029-12-10",
+   "status": "in_force",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=bc0f158d-fff4-f111-84e9-7c1e52631215",
+   "criterion": "Performance Criterion",
+   "variant": "ALL",
+   "variant_details": "Toyota GR86 of model code 3BA-ZN8 within nominated build date range ONLY.",
+   "notes": "This RVSA SEVs Register listing is for Toyota GR86, of model code 3BA-ZN8. within nominated build date range ONLY.",
+   "first_seen": "2026-12-11T11:25:00+00:00",
+   "is_new": true
+  },
   {
    "sev": "SEV-001152",
    "expiry_iso": "2029-12-08",
