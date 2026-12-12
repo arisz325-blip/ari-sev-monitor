@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T11:25:00+00:00",
- "started_at": "2026-12-11T11:24:07+00:00",
+ "generated_at": "2026-12-12T11:44:08+00:00",
+ "started_at": "2026-12-12T11:43:19+00:00",
  "source": {
   "name": "SEVs Register (ROVER)",
   "list_url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVApprovals"
@@ -10,7 +10,7 @@
   "in_force": 583,
   "expired": 567,
   "under_review": 1,
-  "new_recent": 21,
+  "new_recent": 15,
   "expiring_soon": 29,
   "with_report": 380,
   "without_report": 203,
@@ -28,20 +28,20 @@
  },
  "recent_events": [
   {
-   "type": "new",
+   "at": "2026-12-11T11:25:00+00:00",
    "detail": "? - no end date \u00b7 category n/a",
    "sev": "SEV-001153",
    "title": "SEV-001153",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=bc0f158d-fff4-f111-84e9-7c1e52631215",
-   "at": "2026-12-11T11:25:00+00:00"
+   "type": "new",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=bc0f158d-fff4-f111-84e9-7c1e52631215"
   },
   {
-   "type": "new",
+   "at": "2026-12-11T11:25:00+00:00",
    "detail": "? - no end date \u00b7 category n/a",
    "sev": "SEV-001154",
    "title": "SEV-001154",
-   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=51fb53bd-fff4-f111-84e9-7c1e52631215",
-   "at": "2026-12-11T11:25:00+00:00"
+   "type": "new",
+   "url": "https://www.rover.infrastructure.gov.au/PublishedApprovals/SEVDetails/?id=51fb53bd-fff4-f111-84e9-7c1e52631215"
   },
   {
    "at": "2026-12-10T10:12:28+00:00",
@@ -710,8 +710,7 @@
    "variant": "B3S",
    "variant_details": "Alpina B3S E9X variants of build date range 1/04/2010 to 31/05/2013 ONLY",
    "notes": "This SEVs Register listing is for BMW Alpina B3S E9X variants of build date range 1/04/2010 to 31/05/2013 ONLY",
-   "first_seen": "2026-11-12T02:44:23+00:00",
-   "is_new": true
+   "first_seen": "2026-11-12T02:44:23+00:00"
   },
   {
    "sev": "SEV-001141",
@@ -722,8 +721,7 @@
    "variant": "B3 GTS",
    "variant_details": "E92 Alpina B3 GTS, build date range of 1/01/2007 to 1/12/2013 ONLY",
    "notes": "This SEVs Register listing is for BMW E92 Alpina B3 GTS, build date range of 1/01/2007 to 1/12/2013 ONLY",
-   "first_seen": "2026-11-12T02:44:23+00:00",
-   "is_new": true
+   "first_seen": "2026-11-12T02:44:23+00:00"
   },
   {
    "sev": "SEV-001140",
@@ -734,8 +732,7 @@
    "variant": "V8Stealthbeetle - LS3, Right-Hand Drive (RHD)",
    "variant_details": "RHD V8Stealthbeetle variant configured for a LS3-series V8 engine.",
    "notes": "This Register listing relates to the RHD V8Stealthbeetle variant configured for a LS3-series V8 engine ONLY",
-   "first_seen": "2026-11-12T02:44:23+00:00",
-   "is_new": true
+   "first_seen": "2026-11-12T02:44:23+00:00"
   },
   {
    "sev": "SEV-001139",
@@ -746,8 +743,7 @@
    "variant": "ALL",
    "variant_details": "6AA-NE53 series Elgrand",
    "notes": "This SEVs Register listing is for Nissan Elgrand 6AA-NE53 series vehicles that are to be converted to campervans ONLY.",
-   "first_seen": "2026-11-12T02:44:23+00:00",
-   "is_new": true
+   "first_seen": "2026-11-12T02:44:23+00:00"
   },
   {
    "sev": "SEV-001138",
@@ -758,8 +754,7 @@
    "variant": "ALL",
    "variant_details": "Toyota Alphard PHEV AAHP45W series ONLY",
    "notes": "This SEVs Register listing is for Toyota Alphard PHEV AAHP45W series vehicle to be converted into a Campervan as per section 134(b) of the Rules and Schedule 4 of the Rules' section 89(2) Determination ONLY",
-   "first_seen": "2026-11-12T02:44:23+00:00",
-   "is_new": true
+   "first_seen": "2026-11-12T02:44:23+00:00"
   },
   {
    "sev": "SEV-001137",
@@ -770,8 +765,7 @@
    "variant": "ALL",
    "variant_details": "Toyota Vellfire PHEV AAHP45W series vehicle to be converted into a Campervan as per section 134(b) of the Rules and Schedule 4 of the Rules' section 89(2) Determination ONLY",
    "notes": "This RVSA SEVs Register listing is for Toyota Vellfire PHEV AAHP45W series vehicle to be converted into a Campervan as per section 134(b) of the Rules and Schedule 4 of the Rules' section 89(2) Determination ONLY",
-   "first_seen": "2026-11-12T02:44:23+00:00",
-   "is_new": true
+   "first_seen": "2026-11-12T02:44:23+00:00"
   },
   {
    "sev": "SEV-001133",
